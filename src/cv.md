@@ -15,7 +15,7 @@ bannerSummary: I'm James — a passionate UI Developer and Digital Accessibility
 
 <div class="cv-heading">
 
-### Front End Developer at ![EXP logo](/images/avatars/twitter/exp.jpg) [EXP](https://expconsultancy.com/)
+### Website Developer at ![EXP logo](/images/avatars/twitter/exp.jpg) [EXP](https://expconsultancy.com/)
 
 #### August 2025 - Present
 
@@ -23,7 +23,7 @@ bannerSummary: I'm James — a passionate UI Developer and Digital Accessibility
 
 <div class="cv-heading">
 
-### Front End Developer at ![Soap Media logo](/images/avatars/twitter/soap-media.webp) [Soap Media](https://www.soapmedia.co.uk/)
+### Front End Developer at ![Soap Media logo](/images/avatars/twitter/soap_media_logo.jpg) [Soap Media](https://www.soapmedia.co.uk/)
 
 #### September 2024 - February 2025
 
@@ -43,7 +43,6 @@ bannerSummary: I'm James — a passionate UI Developer and Digital Accessibility
 #### April 2021 - July 2024
 
 </div>
-
 
 * Formed and ran the accessibility champions network. Helping bring together people from multiple disciplines with a passion for accessibility to collaborate and make change
 * Contributed to the successful rollout of interactive design annotation workshops using Figma to improve accessibility awareness and feedback loops between designers and developers
