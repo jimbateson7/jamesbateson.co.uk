@@ -14,7 +14,7 @@
 	// .intro__summary
 	&__summary {
 		--flow-space: #{get-size(500)};
-		padding-top: 2rem;
+		padding-top: 1rem;
 		font-weight: 550;
 
 		a {
@@ -52,7 +52,7 @@
 			text-decoration: underline;
 
 			svg {
-				margin-right: .4rem;
+				margin-right: 0.4rem;
 				stroke: currentColor;
 				stroke-width: 2px;
 			}
