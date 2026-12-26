@@ -28,6 +28,7 @@ socialImage: /images/social-share-default.jpg
 ## Making
 
 * Speedlify 2 instance
+* Thinking about an iteration of this site!
 
 ## Reading
 
