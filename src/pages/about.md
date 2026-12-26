@@ -3,7 +3,7 @@ layout: layouts/page.njk
 title: About
 bannerSummary: Hi I'm James — a passionate UI Developer and Digital
   Accessibility Specialist based in the North West
-bannerImage: /images/exp-blog-website-james-bateson-joins-large.jpg
+bannerImage: /images/exp-meettheteam-land-jimb.avif
 bannerImageClass: rounded
 permalink: /about/
 metaTitle: ""
