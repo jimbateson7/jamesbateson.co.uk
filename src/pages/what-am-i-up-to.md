@@ -6,7 +6,7 @@ bannerSummary: I like the idea from the <a
   going on with me in my life currently. This is something different to my
   generic about page and will be updated as and when things change for me.
 permalink: /now/
-metaTitle: Now Now Now
+metaTitle: Now Now Now - James Bateson
 metaDesc: What's going on with me at the moment.
 socialImage: /images/social-share-default.jpg
 ---
