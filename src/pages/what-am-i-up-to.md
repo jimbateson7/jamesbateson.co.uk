@@ -12,19 +12,22 @@ socialImage: /images/social-share-default.jpg
 ---
 ## Enjoying
 
-* A gym/nutrition routine
-* Red Dead Redemption 2
-* Found a good combination of knee supports that's allowing me to get out for 5k or so a couple of times a week (plodding, but slow motion is better than no motion)
+* GTA6
+* Christmas break
+* Parkrun volunteering
+* Making some plans for a more positive 2027
 
 ## Learning
 
-* More about JSON-LD and schema and how it can be used to provide better signals to AEO
-* Working my way through the [Whimsical Animations](https://whimsy.joshwcomeau.com/) course from [Josh W. Comeau](https://www.joshwcomeau.com/)
+* Working my way through a few JS fundamental courses, and hoping to do some TypeScript and React ones following these
+
+  * Just JavaScript
+  * Epic React
+  * Total TypeScript
 
 ## Making
 
 * Speedlify 2 instance
-* GBBO 2026 fan site
 
 ## Reading
 
