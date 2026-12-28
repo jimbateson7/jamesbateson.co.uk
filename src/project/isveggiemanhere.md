@@ -1,12 +1,12 @@
 ---
 layout: layouts/project-single.njk
-url: ""
+title: Is Veggie Man Here?
+url: https://wasveggiemanthere.netlify.app/
 bannerImage: /images/is-veggie-man-here-banner.jpg
 shortDescription: The answer to the most important question every Wednesday and
   Saturday. Is veggie man here?
 date: 2020-05-03T19:10:04.587Z
 listingImage: /images/is-veggie-man-here-listing.jpg
-title: Is Veggie Man Here?
 tags:
   - CSS
   - HTML
