@@ -12,6 +12,22 @@
 		margin-block-start: 1rem;
 	}
 
+	li:first-of-type {
+		border-radius: 3px;
+		padding: 20px;
+		background-color: #cdccff;
+
+		h3 {
+			line-height: 1.15;
+		}
+
+		h3 span {
+			padding: 0;
+			color: #444;
+			background-color: transparent;
+		}
+	}
+
 	h3 {
 		line-height: 1.35;
 		display: block;
