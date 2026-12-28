@@ -16,7 +16,7 @@
 		border-radius: 3px;
 		padding: 20px;
 		background-color: #cdccff;
-		color: light-dark(var(var(--color-dark)), var(--color-white));
+		color: light-dark(var(var(--color-dark)), var(--color-dark));
 
 		h3 {
 			line-height: 1.15;
@@ -26,6 +26,10 @@
 			padding: 0;
 			color: var(--color-dark);
 			background-color: transparent;
+		}
+
+		a {
+			text-decoration-color: var(--color-dark);
 		}
 	}
 
